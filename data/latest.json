@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T02:31:39Z",
+  "updated": "2026-11-30T02:53:37Z",
   "totals": {
     "passed": 657,
     "failed": 0,
@@ -14,11 +14,11 @@
       "failed": 0,
       "skipped": 3,
       "total": 660,
-      "duration_s": 27.14,
+      "duration_s": 25.27,
       "commit": "55c538ccee13",
-      "run_id": "46216155787",
+      "run_id": "46343582052",
       "source": "github-actions",
-      "run_at": "2026-11-29T02:31:39Z",
+      "run_at": "2026-11-30T02:53:37Z",
       "name": "qtharness",
       "about": "Systematic trading research harness for Indian markets (leakage gate, cost model, walk-forward, deflated Sharpe).",
       "code": "private (client work)"

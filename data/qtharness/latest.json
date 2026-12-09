@@ -6,11 +6,11 @@
     "failed": 0,
     "skipped": 3,
     "total": 660,
-    "duration_s": 27.62,
+    "duration_s": 27.07,
     "commit": "55c538ccee13",
-    "run_id": "48008929520",
+    "run_id": "48240500671",
     "source": "github-actions",
-    "run_at": "2026-12-08T07:15:16Z"
+    "run_at": "2026-12-09T06:02:28Z"
   },
   "counts": {
     "passed": 657,
@@ -19,7 +19,7 @@
     "skipped": 3
   },
   "total": 660,
-  "duration_s": 27.62,
+  "duration_s": 27.07,
   "files": {
     "tests/test_account_reconcile.py": {
       "passed": 9

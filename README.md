@@ -2,11 +2,11 @@
 
 Every test run of the EchoNerve systems listed here is published by CI, pass or fail. The code is private; the results are not.
 
-**657 passed · 0 failed · 3 skipped** across 1 system(s). Last run: 2026-12-14T09:39:29Z.
+**657 passed · 0 failed · 3 skipped** across 1 system(s). Last run: 2026-12-15T15:36:55Z.
 
 | System | Status | Passed | Failed | Skipped | Commit | Run (UTC) | Source |
 |---|---|---|---|---|---|---|---|
-| [qtharness](data/qtharness/latest.json) | 🟢 green | 657 | 0 | 3 | `55c538ccee13` | 2026-12-14T09:39:29Z | github-actions |
+| [qtharness](data/qtharness/latest.json) | 🟢 green | 657 | 0 | 3 | `55c538ccee13` | 2026-12-15T15:36:55Z | github-actions |
 
 ## How to read this
 
